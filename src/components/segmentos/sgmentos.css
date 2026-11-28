@@ -156,7 +156,7 @@
     width: 596px;
     height: 588px;
 }
-.lashesquerda p{
+.titulotopolash{
     color: #A1A1AA;
     font-weight: 600;
     font-size: 12px;
@@ -181,7 +181,7 @@
 .lashesquerda span{
     color: #4FEC5E;
 }
-.lashesquerda p:nth-of-type(2){
+.segundop{
     color: #D4D4D8;
     font-size: 16px;
     line-height: 26px;

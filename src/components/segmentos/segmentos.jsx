@@ -31,7 +31,7 @@ export function segmentos(){
             <div class="lashsobramcelhapai">
             <div class="lashesquerda">
                 <div class="topolash">
-                <p><i class="fa-solid fa-eye"></i>Lash e sobrancelhas</p>
+                <p className='titulotopolash'><i class="fa-solid fa-eye"></i>Lash e sobrancelhas</p>
                 <h3>
                     Procedimento de 2 horas 
                    
@@ -40,7 +40,15 @@ export function segmentos(){
                  <p class="segundop">Uma falta num volume russo é meia manhã perdida — e ninguém da lista de espera ficou sabendo da vaga.</p>
                 </div>
                 <ul class="centrolash">
-                    <li></li>
+                    <div className="centrolashconteudo">
+                    <li>
+                        <i class="fa-solid fa-wallet"></i>
+                    </li>
+                    <div className="conteudocentrolash">
+                    <p>Sinal no PIX ao agendar</p>
+                    <p>Você decide se o sinal fica com você quando alguém cancela.</p>
+                    </div>
+                    </div>
                     <li></li>
                     <li></li>
                 </ul>
