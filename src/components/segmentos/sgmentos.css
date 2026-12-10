@@ -204,4 +204,26 @@
     background-color: rgba(255, 255, 255, 0.04);
     min-height: 50.4%;
     margin-top: 5%;
+    list-style: none;
+}
+.centrolashconteudo{
+    color: white;
+    display: flex;
+    align-items: center;
+    
+    min-height: 90px;
+}
+.conteudocentrolash p:nth-of-type(1){
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: 600;
+}
+.conteudocentrolash p:nth-of-type(2){
+    font-size: 14px;
+    line-height: 22.75px;
+    font-weight: 400;
+    color: #a1a1aa;
+}
+.centrolash li{
+    margin: 20px;
 }

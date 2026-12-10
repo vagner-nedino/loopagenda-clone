@@ -44,7 +44,7 @@ export function segmentos(){
                     <li>
                         <i class="fa-solid fa-wallet"></i>
                     </li>
-                    <div className="conteudocentrolash">
+                    <div className="conteudocentrolash cinicio">
                     <p>Sinal no PIX ao agendar</p>
                     <p>Você decide se o sinal fica com você quando alguém cancela.</p>
                     </div>
