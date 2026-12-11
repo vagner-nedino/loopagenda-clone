@@ -49,8 +49,24 @@ export function segmentos(){
                     <p>Você decide se o sinal fica com você quando alguém cancela.</p>
                     </div>
                     </div>
-                    <li></li>
-                    <li></li>
+                     <div className="centrolashconteudo">
+                    <li>
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                    </li>
+                    <div className="conteudocentrolash cmeio">
+                    <p>Lista de espera inteligente</p>
+                    <p>Chamada automática no WhatsApp</p>
+                    </div>
+                    </div>
+                     <div className="centrolashconteudo">
+                    <li>
+                        <i class="fa-solid fa-bell"></i>
+                    </li>
+                    <div className="conteudocentrolash cfim">
+                    <p>Foco nos Lembretes</p>
+                    <p>Confirmação automática antes do atendimento</p>
+                    </div>
+                    </div>
                 </ul>
             </div>
             <div class="lashdireita"></div>

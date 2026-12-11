@@ -213,6 +213,12 @@
     
     min-height: 90px;
 }
+.centrolashconteudo li i{
+    font-size: 29px;
+    border: solid #3436 2px;
+    padding: 14px;
+
+}
 .conteudocentrolash p:nth-of-type(1){
     font-size: 16px;
     line-height: 22px;
